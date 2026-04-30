@@ -2,55 +2,78 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Mujaid Portfolio</title>
     <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
 
-<header>
+<!-- HERO -->
+<header class="hero">
     <h1>Muhammed Mujaid K</h1>
     <p>Embedded Systems & ML Engineer</p>
+    <div class="buttons">
+        <a href="#projects">View Projects</a>
+        <a href="assets/resume.pdf" download>Download Resume</a>
+    </div>
 </header>
 
-<section>
+<!-- ABOUT -->
+<section class="about">
     <h2>About Me</h2>
     <p>
-        I am an Electronics and Communication Engineering student specializing in embedded systems and firmware development.
-        I have hands-on experience with ESP32, AVR, and STM32 microcontrollers and enjoy building real-world systems integrating AI and hardware.
+        Electronics and Communication Engineering student focused on embedded systems and firmware development.
+        Experienced with ESP32, AVR, and STM32 using register-level programming.
+        Passionate about building real-world systems combining embedded hardware and machine learning.
     </p>
 </section>
 
-<section>
+<!-- SKILLS -->
+<section class="skills">
     <h2>Skills</h2>
-    <ul>
-        <li>Embedded C (Register-Level)</li>
-        <li>ESP32, AVR, STM32</li>
-        <li>GPIO, UART, SPI, I2C</li>
-        <li>Python (Basic)</li>
-        <li>Git, Proteus, MATLAB</li>
-    </ul>
+    <div class="grid">
+        <div>Embedded C</div>
+        <div>ESP32 / STM32 / AVR</div>
+        <div>GPIO / UART / SPI / I2C</div>
+        <div>Python</div>
+        <div>Raspberry Pi + ML</div>
+        <div>Git / Linux</div>
+    </div>
 </section>
 
-<section>
+<!-- PROJECTS -->
+<section id="projects" class="projects">
     <h2>Projects</h2>
 
-    <h3>Plastic Segregation Using ML</h3>
-    <p>Real-time plastic classification using MobileNetV2 on Raspberry Pi.</p>
+    <div class="card">
+        <h3>Plastic Segregation Using ML</h3>
+        <p>Real-time plastic classification using MobileNetV2 on Raspberry Pi with camera input and actuator-based sorting system.</p>
+    </div>
 
-    <h3>Anti-Sleep Alert System</h3>
-    <p>Driver fatigue detection with real-time alert system.</p>
+    <div class="card">
+        <h3>Anti-Sleep Alert System</h3>
+        <p>Driver drowsiness detection using eye-blink logic with embedded alert mechanism.</p>
+    </div>
 
-    <h3>Sanitary Napkin Vending Machine</h3>
-    <p>Coin-based vending and incineration system.</p>
+    <div class="card">
+        <h3>Sanitary Napkin Vending Machine</h3>
+        <p>Coin-based vending and incineration system using relay control and embedded logic.</p>
+    </div>
 
 </section>
 
-<section>
+<!-- CONTACT -->
+<section class="contact">
     <h2>Contact</h2>
     <p>Email: mujaid0705@gmail.com</p>
     <p>GitHub: github.com/mujaid965-afk</p>
     <p>LinkedIn: linkedin.com/in/muhammed-mujaid</p>
 </section>
+
+<footer>
+    <p>© 2026 Muhammed Mujaid</p>
+</footer>
 
 </body>
 </html>
