@@ -3,76 +3,592 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Mujaid Portfolio</title>
+
+    <meta name="description"
+          content="Muhammed Mujaid K — Embedded Systems and Firmware Engineer focused on STM32, ESP32, FreeRTOS, Embedded C and IoT.">
+
+    <title>Muhammed Mujaid K | Embedded Systems & Firmware</title>
+
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
-<!-- HERO -->
-<header class="hero">
-    <h1>Muhammed Mujaid K</h1>
-    <p>Embedded Systems & ML Engineer</p>
-    <div class="buttons">
-        <a href="#projects">View Projects</a>
-        <a href="assets/resume.pdf" download>Download Resume</a>
+<!-- ================= NAVIGATION ================= -->
+
+<nav class="navbar">
+    <div class="nav-container">
+
+        <a href="#" class="logo">
+            MUJAID<span>.</span>
+        </a>
+
+        <div class="nav-links">
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#education">Education</a>
+            <a href="#contact">Contact</a>
+        </div>
+
     </div>
+</nav>
+
+
+<!-- ================= HERO ================= -->
+
+<header class="hero">
+
+    <div class="hero-grid"></div>
+
+    <div class="hero-content">
+
+        <div class="status">
+            <span class="status-dot"></span>
+            EMBEDDED SYSTEMS / FIRMWARE
+        </div>
+
+        <h1>
+            Muhammed<br>
+            <span>Mujaid K</span>
+        </h1>
+
+        <p class="hero-description">
+            Electronics & Communication Engineer focused on
+            embedded firmware, microcontrollers, RTOS and
+            intelligent connected systems.
+        </p>
+
+        <div class="tech-line">
+            <span>C</span>
+            <span>STM32</span>
+            <span>ESP32</span>
+            <span>FreeRTOS</span>
+            <span>IoT</span>
+        </div>
+
+        <div class="hero-buttons">
+
+            <a href="#projects" class="btn btn-primary">
+                View Projects →
+            </a>
+
+            <a href="https://github.com/mujaid965-afk"
+               target="_blank"
+               rel="noopener"
+               class="btn btn-secondary">
+                GitHub ↗
+            </a>
+
+            <a href="assets/resume.pdf"
+               download
+               class="btn btn-secondary">
+                Resume ↓
+            </a>
+
+        </div>
+
+    </div>
+
+    <div class="scroll-indicator">
+        <span></span>
+        SCROLL TO EXPLORE
+    </div>
+
 </header>
 
-<!-- ABOUT -->
-<section class="about">
-    <h2>About Me</h2>
-    <p>
-        Electronics and Communication Engineering student focused on embedded systems and firmware development.
-        Experienced with ESP32, AVR, and STM32 using register-level programming.
-        Passionate about building real-world systems combining embedded hardware and machine learning.
-    </p>
-</section>
 
-<!-- SKILLS -->
-<section class="skills">
-    <h2>Skills</h2>
-    <div class="grid">
-        <div>Embedded C</div>
-        <div>ESP32 / STM32 / AVR</div>
-        <div>GPIO / UART / SPI / I2C</div>
-        <div>Python</div>
-        <div>Raspberry Pi + ML</div>
-        <div>Git / Linux</div>
-    </div>
-</section>
+<!-- ================= ABOUT ================= -->
 
-<!-- PROJECTS -->
-<section id="projects" class="projects">
-    <h2>Projects</h2>
+<section id="about" class="section">
 
-    <div class="card">
-        <h3>Plastic Segregation Using ML</h3>
-        <p>Real-time plastic classification using MobileNetV2 on Raspberry Pi with camera input and actuator-based sorting system.</p>
-    </div>
+    <div class="section-label">01 / ABOUT</div>
 
-    <div class="card">
-        <h3>Anti-Sleep Alert System</h3>
-        <p>Driver drowsiness detection using eye-blink logic with embedded alert mechanism.</p>
-    </div>
+    <div class="about-layout">
 
-    <div class="card">
-        <h3>Sanitary Napkin Vending Machine</h3>
-        <p>Coin-based vending and incineration system using relay control and embedded logic.</p>
+        <div>
+            <h2>
+                Building systems<br>
+                <span>close to the hardware.</span>
+            </h2>
+        </div>
+
+        <div class="about-text">
+
+            <p>
+                I am an Electronics and Communication Engineering
+                professional focused on embedded systems and
+                firmware development.
+            </p>
+
+            <p>
+                My interests lie in building systems that connect
+                hardware, low-level firmware, real-time operating
+                systems and intelligent software.
+            </p>
+
+            <p>
+                I enjoy working with microcontrollers, communication
+                protocols, sensors and real-world hardware rather
+                than limiting development to software alone.
+            </p>
+
+        </div>
+
     </div>
 
 </section>
 
-<!-- CONTACT -->
-<section class="contact">
-    <h2>Contact</h2>
-    <p>Email: mujaid0705@gmail.com</p>
-    <p>GitHub: github.com/mujaid965-afk</p>
-    <p>LinkedIn: linkedin.com/in/muhammed-mujaid</p>
+
+<!-- ================= SKILLS ================= -->
+
+<section id="skills" class="section skills-section">
+
+    <div class="section-label">02 / TECHNICAL STACK</div>
+
+    <h2>Tools I work with.</h2>
+
+    <div class="skills-grid">
+
+        <div class="skill-card">
+            <div class="skill-number">01</div>
+            <h3>Embedded C</h3>
+            <p>
+                Firmware development, pointers, structures,
+                memory concepts and microcontroller programming.
+            </p>
+        </div>
+
+        <div class="skill-card">
+            <div class="skill-number">02</div>
+            <h3>STM32</h3>
+            <p>
+                GPIO, USART, SPI, I2C, STM32 HAL and
+                peripheral driver development.
+            </p>
+        </div>
+
+        <div class="skill-card">
+            <div class="skill-number">03</div>
+            <h3>RTOS</h3>
+            <p>
+                FreeRTOS tasks, queues, scheduling and
+                real-time embedded application design.
+            </p>
+        </div>
+
+        <div class="skill-card">
+            <div class="skill-number">04</div>
+            <h3>ESP32</h3>
+            <p>
+                ESP-IDF, Wi-Fi connectivity, UART
+                communication and IoT firmware.
+            </p>
+        </div>
+
+        <div class="skill-card">
+            <div class="skill-number">05</div>
+            <h3>Protocols</h3>
+            <p>
+                UART, SPI, I2C and MQTT for
+                embedded communication systems.
+            </p>
+        </div>
+
+        <div class="skill-card">
+            <div class="skill-number">06</div>
+            <h3>Embedded AI</h3>
+            <p>
+                TinyML, machine learning integration and
+                Raspberry Pi based intelligent systems.
+            </p>
+        </div>
+
+    </div>
+
 </section>
+
+
+<!-- ================= PROJECTS ================= -->
+
+<section id="projects" class="section projects-section">
+
+    <div class="section-label">03 / FEATURED PROJECTS</div>
+
+    <div class="projects-heading">
+
+        <h2>
+            Things I've<br>
+            <span>built.</span>
+        </h2>
+
+        <p>
+            Hardware, firmware and intelligent systems
+            designed to solve real-world problems.
+        </p>
+
+    </div>
+
+
+    <!-- FEATURED PROJECT -->
+
+    <article class="project-featured">
+
+        <div class="project-top">
+
+            <span class="project-tag">
+                FEATURED PROJECT
+            </span>
+
+            <span class="project-index">
+                01
+            </span>
+
+        </div>
+
+        <div class="project-content">
+
+            <div class="project-info">
+
+                <h3>
+                    RTOS-Based TinyML
+                    Environmental Monitoring
+                </h3>
+
+                <p>
+                    A real-time environmental monitoring and
+                    anomaly detection system combining STM32,
+                    FreeRTOS, TinyML and ESP32-based IoT
+                    connectivity.
+                </p>
+
+                <div class="architecture">
+                    <span>SENSORS</span>
+                    <b>→</b>
+                    <span>STM32</span>
+                    <b>→</b>
+                    <span>RTOS</span>
+                    <b>→</b>
+                    <span>TINYML</span>
+                    <b>→</b>
+                    <span>ESP32</span>
+                    <b>→</b>
+                    <span>CLOUD</span>
+                </div>
+
+                <div class="project-tech">
+                    <span>STM32F401RE</span>
+                    <span>FreeRTOS</span>
+                    <span>TinyML</span>
+                    <span>ESP-IDF</span>
+                    <span>UART</span>
+                    <span>MQTT</span>
+                </div>
+
+            </div>
+
+            <div class="project-visual">
+
+                <div class="terminal">
+
+                    <div class="terminal-header">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </div>
+
+                    <div class="terminal-body">
+                        <p><span class="terminal-green">SYSTEM</span> environmental_monitor</p>
+                        <p>Temp = 29.42 °C</p>
+                        <p>Pressure = 1005.36 hPa</p>
+                        <p>Gas = 150</p>
+                        <p>Vibration = 0</p>
+                        <p>
+                            Anomaly =
+                            <span class="terminal-green">NORMAL</span>
+                        </p>
+                        <p class="cursor">_</p>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </article>
+
+
+    <!-- OTHER PROJECTS -->
+
+    <div class="project-grid">
+
+        <article class="project-card">
+
+            <div class="project-card-number">
+                02
+            </div>
+
+            <h3>
+                STM32 Peripheral
+                Driver Development
+            </h3>
+
+            <p>
+                Low-level STM32 peripheral driver development
+                covering GPIO, USART, SPI and I2C with a focus
+                on understanding microcontroller peripherals.
+            </p>
+
+            <div class="project-tech">
+                <span>STM32F401RE</span>
+                <span>Embedded C</span>
+                <span>GPIO</span>
+                <span>USART</span>
+                <span>SPI</span>
+                <span>I2C</span>
+            </div>
+
+        </article>
+
+
+        <article class="project-card">
+
+            <div class="project-card-number">
+                03
+            </div>
+
+            <h3>
+                Plastic Segregation
+                Using Machine Learning
+            </h3>
+
+            <p>
+                Computer-vision based plastic classification
+                system using Raspberry Pi, camera input,
+                machine learning and a physical conveyor
+                segregation mechanism.
+            </p>
+
+            <div class="project-tech">
+                <span>Raspberry Pi</span>
+                <span>Python</span>
+                <span>MobileNetV2</span>
+                <span>Computer Vision</span>
+            </div>
+
+        </article>
+
+
+        <article class="project-card">
+
+            <div class="project-card-number">
+                04
+            </div>
+
+            <h3>
+                Anti-Sleep Alert System
+            </h3>
+
+            <p>
+                Embedded driver drowsiness detection system
+                based on eye-blink monitoring with an alert
+                mechanism.
+            </p>
+
+            <div class="project-tech">
+                <span>Embedded C</span>
+                <span>Microcontroller</span>
+                <span>Sensors</span>
+            </div>
+
+        </article>
+
+
+        <article class="project-card">
+
+            <div class="project-card-number">
+                05
+            </div>
+
+            <h3>
+                Sanitary Napkin
+                Vending Machine
+            </h3>
+
+            <p>
+                Automated vending and incineration system
+                using embedded control logic, coin detection
+                and relay-based actuation.
+            </p>
+
+            <div class="project-tech">
+                <span>Embedded Systems</span>
+                <span>Relay</span>
+                <span>Control Logic</span>
+            </div>
+
+        </article>
+
+    </div>
+
+</section>
+
+
+<!-- ================= EDUCATION ================= -->
+
+<section id="education" class="section education-section">
+
+    <div class="section-label">04 / EDUCATION</div>
+
+    <h2>Education.</h2>
+
+    <div class="timeline">
+
+        <div class="timeline-item">
+
+            <div class="timeline-year">
+                2026
+            </div>
+
+            <div>
+                <h3>
+                    B.Tech — Electronics &
+                    Communication Engineering
+                </h3>
+
+                <p>
+                    Government Engineering College Palakkad
+                    <br>
+                    APJ Abdul Kalam Technological University
+                </p>
+            </div>
+
+        </div>
+
+        <div class="timeline-item">
+
+            <div class="timeline-year">
+                2023
+            </div>
+
+            <div>
+                <h3>
+                    Diploma — Electronics Engineering
+                </h3>
+
+                <p>
+                    Diploma in Electronics Engineering
+                </p>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= CERTIFICATIONS ================= -->
+
+<section class="section certifications-section">
+
+    <div class="section-label">05 / CERTIFICATIONS</div>
+
+    <h2>Learning beyond the classroom.</h2>
+
+    <div class="cert-grid">
+
+        <div class="cert-card">
+            <span>01</span>
+            <h3>Embedded Systems</h3>
+            <p>
+                Embedded Systems Software Engineering
+                training.
+            </p>
+        </div>
+
+        <div class="cert-card">
+            <span>02</span>
+            <h3>IoT</h3>
+            <p>
+                NPTEL Internet of Things certification.
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= CONTACT ================= -->
+
+<section id="contact" class="contact-section">
+
+    <div class="contact-grid">
+
+        <div>
+
+            <div class="section-label">
+                06 / CONTACT
+            </div>
+
+            <h2>
+                Let's build<br>
+                <span>something real.</span>
+            </h2>
+
+            <p>
+                Interested in embedded systems, firmware,
+                IoT or electronics? Feel free to connect.
+            </p>
+
+        </div>
+
+        <div class="contact-links">
+
+            <a href="mailto:mujaid0705@gmail.com">
+                <span>Email</span>
+                <strong>→</strong>
+            </a>
+
+            <a href="https://github.com/mujaid965-afk"
+               target="_blank"
+               rel="noopener">
+                <span>GitHub</span>
+                <strong>↗</strong>
+            </a>
+
+            <a href="https://linkedin.com/in/muhammed-mujaid"
+               target="_blank"
+               rel="noopener">
+                <span>LinkedIn</span>
+                <strong>↗</strong>
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= FOOTER ================= -->
 
 <footer>
-    <p>© 2026 Muhammed Mujaid</p>
+
+    <div>
+        MUHAMMED MUJAID K
+    </div>
+
+    <p>
+        Embedded Systems • Firmware • IoT
+    </p>
+
+    <p>
+        © 2026 Muhammed Mujaid
+    </p>
+
 </footer>
 
 </body>
